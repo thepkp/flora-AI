@@ -207,6 +207,28 @@ CoraAI/
 
 ---
 
+# Local Development
+
+The development environment runs the React frontend and FastAPI backend in Docker with live reload enabled.
+
+```bash
+docker compose -f docker-compose.alloy.yaml up -d
+```
+
+Once both services are healthy:
+
+- Frontend: http://localhost:5173
+- API health: http://localhost:8000/api/v1/health
+- Interactive API docs: http://localhost:5173/api/docs
+
+Follow service output with:
+
+```bash
+docker compose -f docker-compose.alloy.yaml logs -f
+```
+
+---
+
 # 📌 Project Status
 
 🚧 Currently under active development as part of a hackathon project.
